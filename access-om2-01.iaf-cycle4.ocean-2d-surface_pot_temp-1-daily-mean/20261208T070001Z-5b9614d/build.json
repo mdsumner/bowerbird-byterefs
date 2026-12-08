@@ -1,0 +1,63 @@
+{
+  "dataset": "access-om2-01.iaf-cycle4.ocean-2d-surface_pot_temp-1-daily-mean",
+  "build_id": "20261208T070001Z-5b9614d",
+  "release_tag": "access-om2-01.iaf-cycle4.ocean-2d-surface_pot_temp-1-daily-mean@20261208T070001Z-5b9614d",
+  "product": null,
+  "format_version": "byterefs/0.1",
+  "generator": "https://github.com/mdsumner/raad.virtualize.git 5b9614d",
+  "created": "2026-12-08 07:00:01 UTC",
+  "config": "access-om2-01.sh",
+  "source_ids": [
+    "gdata_cj50_om2_01_iaf_cycle4"
+  ],
+  "n_sources": 734,
+  "n_refs": 557050,
+  "n_chunks": 557050,
+  "bytes": 255408050020,
+  "remap": [
+    {
+      "target": "gdal",
+      "prefix": "/g/data/cj50/",
+      "replacement": "/vsicurl/https://thredds.nci.org.au/thredds/fileServer/cj50/"
+    },
+    {
+      "target": "public",
+      "prefix": "/g/data/cj50/",
+      "replacement": "https://thredds.nci.org.au/thredds/fileServer/cj50/"
+    }
+  ],
+  "files": [
+    {
+      "name": "refs_geolat_t.parquet",
+      "size": 2702,
+      "sha256": "bdaca1bce961aff12de69b7799c042214798a476484c91abae23f8ddb9d20c76"
+    },
+    {
+      "name": "refs_geolon_t.parquet",
+      "size": 2707,
+      "sha256": "e65edcb3a67a511156e3fa39fadf481a17f1cbf3d608af7f2eb83218bf008365"
+    },
+    {
+      "name": "refs_surface_pot_temp.parquet",
+      "size": 5623516,
+      "sha256": "f7a1855f0f60ddd563569c1414b20a3ad1ca5aa07e08ec15972c2f2d4b73167d"
+    },
+    {
+      "name": "sources.parquet",
+      "size": 25936,
+      "sha256": "a70d468ae6e8c89064d09abce1d036eb6cbbae6053e510e8af6af0ae36b7ad39"
+    },
+    {
+      "name": "sources.meta.tsv",
+      "size": 300861,
+      "sha256": "7e30bc7ff1ede681277599332610e31dff8f061149c5d5976a651c1d2454e831"
+    },
+    {
+      "name": "plan.vrt",
+      "size": 336920,
+      "sha256": "564fc122d49bfb630cef80de732e045df86187f3f0504818b62292aac5dc0ed1"
+    }
+  ],
+  "collected": "2026-12-08T11:04:40Z",
+  "collected_from": "/scratch/jk72/mds581/raad.virtualize/access-om2-01.iaf-cycle4.ocean-2d-surface_pot_temp-1-daily-mean"
+}
